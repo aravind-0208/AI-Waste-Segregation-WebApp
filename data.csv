@@ -1,0 +1,67 @@
+item,category
+banana peel,Wet Waste
+banana skin,Wet Waste
+fruit waste,Wet Waste
+vegetable peels,Wet Waste
+leftover food,Wet Waste
+food scraps,Wet Waste
+rice waste,Wet Waste
+tea waste,Wet Waste
+egg shells,Wet Waste
+
+plastic bottle,Dry Recyclable
+plastic water bottle,Dry Recyclable
+plastic bag,Dry Recyclable
+milk packet,Dry Recyclable
+polythene cover,Dry Recyclable
+paper,Dry Recyclable
+newspaper,Dry Recyclable
+cardboard box,Dry Recyclable
+metal can,Dry Recyclable
+
+chips wrapper,Dry Non-Recyclable
+chocolate wrapper,Dry Non-Recyclable
+biscuit wrapper,Dry Non-Recyclable
+thermocol,Dry Non-Recyclable
+foam plate,Dry Non-Recyclable
+used tissue,Dry Non-Recyclable
+diaper,Dry Non-Recyclable
+
+battery,E-Waste
+used battery,E-Waste
+mobile battery,E-Waste
+old phone,E-Waste
+mobile charger,E-Waste
+laptop charger,E-Waste
+earphones,E-Waste
+keyboard,E-Waste
+
+paint can,Hazardous
+chemical bottle,Hazardous
+cleaning chemical,Hazardous
+expired medicine,Hazardous
+tablet strip,Hazardous
+bulb,Hazardous
+tube light,Hazardous
+
+used mask,Biomedical
+medical mask,Biomedical
+syringe,Biomedical
+needle,Biomedical
+bandage,Biomedical
+medical gloves,Biomedical
+
+glass bottle,Glass
+broken glass,Glass
+mirror glass,Glass
+window glass,Glass
+
+old clothes,Textile Waste
+torn clothes,Textile Waste
+fabric waste,Textile Waste
+
+dry leaves,Green Waste
+garden waste,Green Waste
+tree branches,Green Waste
+
+
